@@ -1,0 +1,268 @@
+/* --- Variables & Reset --- */
+:root {
+    --primary: #4a90e2;      /* Professional Blue */
+    --success: #27ae60;      /* Success Green */
+    --danger: #e74c3c;       /* Recording Red */
+    --warning: #f39c12;      /* OK/Trim Orange */
+    --dark: #2c3e50;         /* Text/Header Dark */
+    --light-bg: #f4f7f6;     /* Page Background */
+    --white: #ffffff;
+    --border: #e1e1e1;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark);
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Layout Container --- */
+.container {
+    width: 100%;
+    max-width: 850px;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: var(--dark);
+    border-bottom: 2px solid var(--light-bg);
+    padding-bottom: 15px;
+}
+
+/* --- Sections --- */
+section {
+    margin-bottom: 40px;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background-color: var(--white);
+}
+
+h3 {
+    margin-top: 0;
+    color: var(--primary);
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- Row Styling --- */
+.row {
+    background: #fdfdfd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    border: 1px solid #efefef;
+    transition: transform 0.2s ease;
+}
+
+.row:hover {
+    border-color: var(--primary);
+}
+
+/* --- Inputs --- */
+input[type="file"] {
+    flex: 1;
+    min-width: 200px;
+}
+
+input[type="number"] {
+    width: 65px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.time-inputs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* --- Buttons --- */
+button {
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:disabled {
+    background-color: #bdc3c7 !important;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.add-btn {
+    background: #ecf0f1;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.add-btn:hover {
+    background: #d5dbdb;
+}
+
+.primary-btn {
+    background: var(--primary);
+    color: white;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 1.05rem;
+}
+
+.primary-btn:hover {
+    background: #357abd;
+}
+
+.ok-btn {
+    background: var(--warning);
+    color: white;
+}
+
+.ok-btn:hover {
+    background: #d68910;
+}
+
+.ok-final-btn {
+    background: var(--success);
+    color: white;
+    margin-top: 15px;
+}
+
+.rec-btn {
+    background: var(--danger);
+    color: white;
+}
+
+.stop-btn {
+    background: var(--dark);
+    color: white;
+}
+
+.toggle-btn {
+    background: #95a5a6;
+    color: white;
+}
+
+.final-btn {
+    background: #8e44ad;
+    color: white;
+    width: 100%;
+    padding: 18px;
+    font-size: 1.3rem;
+    box-shadow: 0 4px 15px rgba(142, 68, 173, 0.3);
+}
+
+.final-btn:hover {
+    background: #7d3c98;
+}
+
+/* --- Galleries & Previews --- */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border: 1px dashed #ccc;
+    min-height: 60px;
+}
+
+.clip-card {
+    text-align: center;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.preview-box {
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.preview-box h4 {
+    margin-top: 0;
+    color: #ecf0f1;
+}
+
+video, audio {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 8px;
+    background: #000;
+}
+
+/* Audio specifically doesn't need a black background */
+audio {
+    background: transparent;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.download-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: var(--success);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* --- Utilities --- */
+.hidden {
+    display: none !important;
+}
+
+.rec-status {
+    width: 100%;
+    font-size: 0.85rem;
+    color: var(--danger);
+    margin-top: 5px;
+    font-weight: bold;
+}

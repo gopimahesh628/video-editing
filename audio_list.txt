@@ -1,0 +1,5 @@
+file 'C:\Users\gopi mahesh\Downloads\vmp\videos\audio\clips\audio_0.aac'
+file 'C:\Users\gopi mahesh\Downloads\vmp\videos\audio\clips\audio_1.aac'
+file 'C:\Users\gopi mahesh\Downloads\vmp\videos\audio\clips\audio_2.aac'
+file 'C:\Users\gopi mahesh\Downloads\vmp\videos\audio\clips\audio_3.aac'
+file 'C:\Users\gopi mahesh\Downloads\vmp\videos\audio\clips\audio_4.aac'

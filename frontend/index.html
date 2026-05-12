@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VMP Professional Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Video Merge Pipeline</h1>
+
+        <section>
+            <h3>Step 1: Video Segments</h3>
+            <div id="videoContainer"></div>
+            <button class="add-btn" onclick="addVideoRow()">➕ Add Another Video</button>
+            
+            <div id="trimmedVideoGallery" class="gallery">
+                </div>
+
+            <button class="primary-btn" onclick="mergeAllVideos()">Upload & Merge All Videos</button>
+            
+            <div id="videoPreviewArea" class="hidden preview-box">
+                <h4>Full Video Preview</h4>
+                <video id="vPreview" controls></video>
+                <div class="controls">
+                    <button class="ok-final-btn" onclick="confirmVideo()">💾 Save to Output Folder</button>
+                    <button class="toggle-btn" onclick="toggleAudio(true)">🔇 Mute</button>
+                    <button class="toggle-btn" onclick="toggleAudio(false)">🔊 Unmute</button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>Step 2: Audio Segments (Upload or Record)</h3>
+            <div id="audioContainer"></div>
+            <button class="add-btn" onclick="addAudioRow()">➕ Add Another Audio</button>
+            
+            <div id="trimmedAudioGallery" class="gallery">
+                </div>
+
+            <button class="primary-btn" onclick="mergeAllAudios()">Upload & Merge All Audios</button>
+            
+            <div id="audioPreviewArea" class="hidden preview-box">
+                <h4>Full Audio Preview</h4>
+                <audio id="aPreview" controls></audio>
+                <br>
+                <button class="ok-final-btn" onclick="confirmAudio()">💾 Save to Output Folder</button>
+            </div>
+        </section>
+
+        <section class="final-section">
+            <h3>Step 3: Final Production</h3>
+            <button class="final-btn" onclick="finalMerge()">🚀 Final Merge (Video + Audio)</button>
+            <div id="finalArea" class="hidden preview-box">
+                <video id="finalVid" controls></video>
+                <br>
+                <a id="downloadLink" class="download-link" download>⬇️ Download Final Masterpiece</a>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
